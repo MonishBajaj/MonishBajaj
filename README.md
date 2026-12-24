@@ -2,7 +2,7 @@
 
 I’m an AI engineer working on robotics, model evaluation, and applied machine learning. My projects include robot failure diagnosis, source-backed research tools, and full-stack AI applications.
 
-[View my GitHub repositories](https://github.com/MonishBajaj?tab=repositories)
+[Visit my portfolio](https://moneshk-rai-bajaj-portfolio.vercel.app/) · [View my GitHub repositories](https://github.com/MonishBajaj?tab=repositories)
 
 ## 💻 Tech stack
 
