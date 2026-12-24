@@ -1,8 +1,8 @@
 # 👋 Hi, I’m Moneshk Rai Bajaj
 
-I build AI tools and web apps. My projects span multi-agent workflows, source-backed search for students, and research on how to diagnose failures in robot behavior trees.
+I’m an AI engineer working on robotics, model evaluation, and applied machine learning. My projects include robot failure diagnosis, source-backed research tools, and full-stack AI applications.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-4338CA?style=for-the-badge)](https://github.com/MonishBajaj/Portfolio) [![GitHub repositories](https://img.shields.io/badge/Repositories-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MonishBajaj?tab=repositories)
+[View my GitHub repositories](https://github.com/MonishBajaj?tab=repositories)
 
 ## 💻 Tech stack
 
@@ -86,6 +86,6 @@ I build AI tools and web apps. My projects span multi-agent workflows, source-ba
 
 ## 🚀 Selected projects
 
-- [**BTCause**](https://github.com/MonishBajaj/BTCause) — Research code and experiments for diagnosing failures in robot behavior trees.
+- **BTCause** · Research on diagnosing failures in robot behavior trees and evaluating how those diagnoses help with recovery.
 - [**Uniguide**](https://github.com/MonishBajaj/Uniguide) — A study-abroad course finder designed to show sources for requirements and deadlines.
 - [**AI Projects**](https://github.com/MonishBajaj/AI-Projects) — Experiments in agent-assisted coding, research workflows, and document analysis.
